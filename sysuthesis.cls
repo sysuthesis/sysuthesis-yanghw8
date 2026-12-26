@@ -179,9 +179,12 @@
 
 
 % font setup
-\setmainfont{Times New Roman}
-\setmathrm{Times New Roman} % 数学字体设为 Times New Roman
-\setCJKmathfont{Times New Roman} % 中文里面的数字字体设为 Times New Roman
+\IfFontExistsTF{Times New Roman}
+  {\newcommand{\sysuLatinFont}{Times New Roman}}
+  {\newcommand{\sysuLatinFont}{TeX Gyre Termes}}
+\setmainfont{\sysuLatinFont}
+\setmathrm{\sysuLatinFont} % 数学字体设为 Times New Roman
+\setCJKmathfont{\sysuLatinFont} % 中文里面的数字字体设为 Times New Roman
 
 
 \newcommand{\sysuset}[1]{
@@ -279,7 +282,7 @@
     \begin{center}
         \songti{\zihao{3}\sysu@title@zh}\\
         \vspace*{45pt}
-        {\fontspec{Times New Roman}{\zihao{-4}\sysu@title@en}}\\
+        {\fontspec{\sysuLatinFont}{\zihao{-4}\sysu@title@en}}\\
     \end{center}
     \vspace*{55pt}
     \begin{flushleft}

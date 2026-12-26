@@ -6,6 +6,16 @@
 
 本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
 
+## 统一 Docker 编译
+
+在仓库根目录使用 Docker 和 POSIX shell（macOS、Linux 或 WSL）。首次运行会自动拉取[公共镜像](https://github.com/sysuthesis/texlive)。也可按镜像仓库的说明本地构建。
+
+```sh
+./build-docker
+```
+
+源码只读挂载，容器断网编译，成功后将 PDF 写入 `build/`。输出论文 `thesis.pdf` 和开题报告 `proposal.pdf`。缺少 Times New Roman 时使用 TeX Gyre Termes。
+
 **sysuthesis-unofficial**是旨在为中山大学熟悉LaTeX语言的研究生提供一个方便易用的学位论文写作模版，其设置的排版格式力求尽可能符合《[中山大学研究生学位论文格式要求]({https://graduate.sysu.edu.cn/sites/graduate.prod.dpcms4.sysu.edu.cn/files/2019-04/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E6%A0%BC%E5%BC%8F%E8%A6%81%E6%B1%82.pdf})》。
 
 本模版暂时没有为本科生学位论文设置格式，如果您是本科生，请移步至[sysu-thesis](https://github.com/SYSU-SCC/sysu-thesis)。如果您没有接触过LaTeX，又不打算花费时间和精力来入门，推荐您使用Microsoft Office套装来编写您的学位论文。
