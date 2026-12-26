@@ -1,5 +1,11 @@
 # sysuthesis-unofficial
 
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 yanghw8/sysuthesis-unofficial](https://github.com/yanghw8/sysuthesis-unofficial)
+
+**示例入口**　[thesis.tex](thesis.tex)。开题报告入口为 [proposal.tex](proposal.tex)，公共信息在 [setup.tex](setup.tex)。编译前请检查 `pinyin.ldf` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
 **sysuthesis-unofficial**是旨在为中山大学熟悉LaTeX语言的研究生提供一个方便易用的学位论文写作模版，其设置的排版格式力求尽可能符合《[中山大学研究生学位论文格式要求]({https://graduate.sysu.edu.cn/sites/graduate.prod.dpcms4.sysu.edu.cn/files/2019-04/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E6%A0%BC%E5%BC%8F%E8%A6%81%E6%B1%82.pdf})》。
 
 本模版暂时没有为本科生学位论文设置格式，如果您是本科生，请移步至[sysu-thesis](https://github.com/SYSU-SCC/sysu-thesis)。如果您没有接触过LaTeX，又不打算花费时间和精力来入门，推荐您使用Microsoft Office套装来编写您的学位论文。
